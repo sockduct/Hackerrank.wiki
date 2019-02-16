@@ -17,5 +17,5 @@
 ![Insert Gist Link in Canvas](images/canvas_insert_link_for_gist.png)
 
 <hr>
-[Back to HackerRank Repo Wiki Home](Home.md)
+[Back to HackerRank Repo Wiki Home](Home)
 
