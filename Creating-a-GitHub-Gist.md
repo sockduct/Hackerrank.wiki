@@ -1,6 +1,3 @@
-# Creating a GitHub Gist
-<hr>
-
 * From your GitHub account (github.com/username) in the upper right hand corner, click on the + and select New gist:
 ![New Gist](images/new_gist.png)
 
@@ -17,5 +14,6 @@
 ![Insert Gist Link in Canvas](images/canvas_insert_link_for_gist.png)
 
 <hr>
+
 [Back to HackerRank Repo Wiki Home](Home)
 
