@@ -2,6 +2,7 @@ Welcome to the HackerRank Repo Wiki!
 <hr>
 
 # Articles
+* [Competitive Coding](Competitive-Coding)
 * [Creating a GitHub Gist](Creating-a-GitHub-Gist)
 * [Why Git and GitHub](Why-Git-and-GitHub)
 
